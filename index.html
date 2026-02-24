@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intercambio - Miniproyecto 1</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-light">
+
+    <div class="container d-flex justify-content-center align-items-center vh-100">
+        <div class="card shadow-lg p-4" style="max-width: 400px; width: 100%;">
+            <div class="text-center mb-4">
+                <img src="assets/logo.png" alt="Logo Intercambio" class="img-fluid mb-3" style="max-height: 100px;">
+                <h2 class="fw-bold">Intercambio</h2>
+                <p class="text-muted">Miniproyecto #1 - Tecnologías Web</p>
+            </div>
+
+            <div id="pantalla-inicio">
+                <label for="nombreOrganizador" class="form-label">¿Cuál es tu nombre? (Organizador)</label>
+                <input type="text" id="nombreOrganizador" class="form-control mb-3" placeholder="Ej. Juan">
+                
+                <div class="form-check mb-4">
+                    <input class="form-check-checked" type="checkbox" id="incluirOrganizador" checked>
+                    <label class="form-check-label" for="incluirOrganizador">
+                        Inclúyeme en el sorteo
+                    </label>
+                </div>
+
+                <button class="btn btn-primary w-100 py-2" onclick="guardarOrganizador()">
+                    Continuar <i class="bi bi-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/storage.js"></script>
+</body>
+</html>
